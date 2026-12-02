@@ -1,0 +1,7 @@
+{
+  "name": "orbit-hopper",
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}
